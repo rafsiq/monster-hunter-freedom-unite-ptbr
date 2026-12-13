@@ -43,25 +43,6 @@ https://www.youtube.com/watch?v=dP2r8gF6CYc
 
 **v1.2**, lançada em 13/12/2026.
 
-### Alterações da v1.2
-
-Foram revisados 32 textos do jogo em relação ao patch anterior:
-
-- A habilidade **Bravura** foi padronizada em menus, joias, descrições de adornos e textos explicativos;
-- A concordância de **Afiação** foi corrigida em instruções de missões e textos da Vila, e o rótulo **Mestre Afiador** foi ajustado;
-- Os nomes **Megaisotônico** e **Condecoração** foram corrigidos, junto às dicas sobre bebidas de Vigor;
-- Os comandos **Info Hab.** e **Excluir** foram encurtados para caber no menu de conjuntos.
-
-O glossário do projeto também foi confrontado com o de *Monster Hunter Freedom* para revisar a consistência dos termos.
-
-### Alterações da v1.1
-
-- Pequenas correções em textos que saíam das caixas;
-- Correção de alguns termos fora da padronização;
-- Revisão geral das descrições de armas e armaduras.
-
-As versões anteriores [v1.1](https://github.com/rafsiq/monster-hunter-freedom-unite-ptbr/releases/tag/v1.1) e [v1.0](https://github.com/rafsiq/monster-hunter-freedom-unite-ptbr/releases/tag/v1.0) permanecem disponíveis.
-
 ## Requisitos
 
 - Uma cópia própria da edição americana de *Monster Hunter Freedom Unite* para PSP, versão 1.01.
