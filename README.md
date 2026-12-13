@@ -41,7 +41,18 @@ https://www.youtube.com/watch?v=dP2r8gF6CYc
 
 ## Versão do patch
 
-**v1.1**, lançada em 25/10/2026; patch atualizado em 15/11/2026.
+**v1.2**, lançada em 13/12/2026.
+
+### Alterações da v1.2
+
+Foram revisados 32 textos do jogo em relação ao patch anterior:
+
+- A habilidade **Bravura** foi padronizada em menus, joias, descrições de adornos e textos explicativos;
+- A concordância de **Afiação** foi corrigida em instruções de missões e textos da Vila, e o rótulo **Mestre Afiador** foi ajustado;
+- Os nomes **Megaisotônico** e **Condecoração** foram corrigidos, junto às dicas sobre bebidas de Vigor;
+- Os comandos **Info Hab.** e **Excluir** foram encurtados para caber no menu de conjuntos.
+
+O glossário do projeto também foi confrontado com o de *Monster Hunter Freedom* para revisar a consistência dos termos.
 
 ### Alterações da v1.1
 
@@ -49,7 +60,7 @@ https://www.youtube.com/watch?v=dP2r8gF6CYc
 - Correção de alguns termos fora da padronização;
 - Revisão geral das descrições de armas e armaduras.
 
-A [v1.0](https://github.com/rafsiq/monster-hunter-freedom-unite-ptbr/releases/tag/v1.0) permanece disponível.
+As versões anteriores [v1.1](https://github.com/rafsiq/monster-hunter-freedom-unite-ptbr/releases/tag/v1.1) e [v1.0](https://github.com/rafsiq/monster-hunter-freedom-unite-ptbr/releases/tag/v1.0) permanecem disponíveis.
 
 ## Requisitos
 
@@ -70,11 +81,11 @@ Outras regiões, versões, imagens modificadas ou arquivos compactados não são
 
 ## Como instalar
 
-1. Baixe `Monster-Hunter-Freedom-Unite-PTBR-v1.1.xdelta` da pasta [patches](patches) ou da [Release v1.1](https://github.com/rafsiq/monster-hunter-freedom-unite-ptbr/releases/tag/v1.1).
+1. Baixe `Monster-Hunter-Freedom-Unite-PTBR-v1.2.xdelta` da pasta [patches](patches) ou da [Release v1.2](https://github.com/rafsiq/monster-hunter-freedom-unite-ptbr/releases/tag/v1.2).
 2. Instale ou baixe um aplicador compatível com Xdelta 3.
 3. Selecione sua ISO base como arquivo de origem.
 4. Selecione o arquivo `.xdelta` baixado como patch.
-5. Escolha `Monster Hunter Freedom Unite (PT-BR) v1.1.iso` como arquivo de saída.
+5. Escolha `Monster Hunter Freedom Unite (PT-BR) v1.2.iso` como arquivo de saída.
 
 Confirme os hashes informados abaixo antes de jogar. Preserve a ISO original.
 
@@ -82,11 +93,11 @@ Confirme os hashes informados abaixo antes de jogar. Preserve a ISO original.
 
 | Propriedade | Valor |
 | --- | --- |
-| Nome sugerido | `Monster Hunter Freedom Unite (PT-BR) v1.1.iso` |
+| Nome sugerido | `Monster Hunter Freedom Unite (PT-BR) v1.2.iso` |
 | Tamanho | 886.702.080 bytes |
-| SHA-256 | `4c9870093decc0ec8aa4294be8c8204cc7983e5f0309f87bb74ff13dc8096f71` |
+| SHA-256 | `b6bc11654fa35dd4a0155251aa5c13489c3c65493a62fc7f1d2864b987dabf20` |
 
-O patch `.xdelta` possui SHA-256 `63ee2cb98b1a058a6982acba8dd47116db50df493ba62ac5ede96787cc373da7`. Consulte também [CHECKSUMS.md](CHECKSUMS.md).
+O patch `.xdelta` possui SHA-256 `c3870da71e8a122227c2c5746ce310c5231465a456eec0fb5c870758f0459342`. Consulte também [CHECKSUMS.md](CHECKSUMS.md).
 
 ## Problemas conhecidos
 
